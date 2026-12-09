@@ -2,6 +2,22 @@
 
 筋骨格モデルの保存軌道から、走速度、ハムストリングの筋線維長、腱張力、吸収仕事を再計算するためのコードと入力データです。解析対象は1選手モデルです。追加探索の収録時点は2026年12月9日です。
 
+## 元文献・コードの引用
+
+本実装は、Haralabidisらが接地時の足部位置と膝間距離を調べるために公開したスプリント予測シミュレーションを拡張したものです。本版では、接地時の骨盤傾斜を拘束する条件、ハムストリングの筋線維長に罰則を加える条件、速度固定対照、および保存軌道を再解析するPythonコードを追加しました。研究で利用する際は、原著論文と著者のコードを引用し、本版の追加解析には使用したコミットも併記してください。
+
+| 引用対象 | 出典 |
+| --- | --- |
+| スプリント予測シミュレーションの原著 | Haralabidis N, Eaton AJ, Delp SL, Hicks JL (2025). *Simulations Reveal How Touchdown Kinematic Variables Affect Top Sprinting Speed: Implications for Coaching*. Medicine & Science in Sports & Exercise, 57(12), 2807–2815. [査読論文（DOI）](https://doi.org/10.1249/MSS.0000000000003797)・[プレプリント（2024年）](https://doi.org/10.1101/2024.10.08.617292) |
+| 著者が公開したコード・データ | [nicos1993/Pred_Sim_Sprinting](https://github.com/nicos1993/Pred_Sim_Sprinting) |
+| 同梱のOpenSimモデルが引用する走行モデル | Hamner SR, Seth A, Delp SL (2010). *Muscle contributions to propulsion and support during running*. Journal of Biomechanics, 43(14), 2709–2716. [原著論文（DOI）](https://doi.org/10.1016/j.jbiomech.2010.06.025) |
+
+## ライセンスと再利用
+
+2026年12月9日に確認した上流の公開版には、リポジトリ全体の利用条件を定めるライセンスファイルは見当たりませんでした。原著論文のライセンス表記は論文に対するものです。コード・モデル・データを改変・再配布する際は、各ファイルの権利表示に従い、許諾範囲が明示されていない部分は権利者に確認してください。[確認した上流の版](https://github.com/nicos1993/Pred_Sim_Sprinting/tree/faf146014535c599f3db4bb10a9e4a8849eb1477)
+
+同梱ファイルでは、CasADi由来のコールバックにライセンス条項、MathWorks由来のフィルタ関数に著作権表示、OpenSimモデルに作成者と原著の記録があります。[CasADiコールバック](Pred_Sim_Sprinting/UtilityFunctions/NlpCallback_forOCP.m)・[フィルタ関数の表示例](Pred_Sim_Sprinting/UtilityFunctions/butter_edit.m)・[OpenSimモデルのクレジット](Pred_Sim_Sprinting/OpenSimModel/Scaled_FullBody_HamnerModel_Muscle_withContact.osim)
+
 ## 保存軌道から再計算する
 
 Python 3.12または3.13を用意し、リポジトリを取得したディレクトリで実行します。以下はWindows PowerShellの例です。
