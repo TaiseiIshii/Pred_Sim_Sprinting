@@ -1,0 +1,35 @@
+### [1/7] w0000_F  cond=_HamPareto_Nom_w0000  init=forward_from_NominalN100
+Number of Iterations....: 153
+                                   (scaled)                 (unscaled)
+Constraint violation....:  1.4358578921092329e-008   4.4503359276859555e-005
+EXIT: Optimal Solution Found.
+### [2/7] w0050_F  cond=_HamPareto_Nom_w0050  init=forward_cont_from_w0000
+Number of Iterations....: 682
+                                   (scaled)                 (unscaled)
+Constraint violation....:  3.4912151590417268e-009   1.5487801192648476e-005
+EXIT: Optimal Solution Found.
+### [3/7] w0100_F  cond=_HamPareto_Nom_w0100  init=forward_cont_from_w0050
+Number of Iterations....: 446
+                                   (scaled)                 (unscaled)
+Constraint violation....:  1.9627880308531586e-008   5.8053961950577104e-005
+EXIT: Optimal Solution Found.
+### [4/7] w0200_F  cond=_HamPareto_Nom_w0200  init=forward_cont_from_w0100
+Number of Iterations....: 915
+                                   (scaled)                 (unscaled)
+Constraint violation....:  5.6388695027892386e-008   1.7950746155293018e-005
+EXIT: Optimal Solution Found.
+### [5/7] w0100_B  cond=_HamPareto_Nom_w0100  init=from_NominalN100
+Number of Iterations....: 553
+                                   (scaled)                 (unscaled)
+Constraint violation....:  6.9136761454708752e-009   1.5750221237453843e-005
+EXIT: Optimal Solution Found.
+### [6/7] w0200_B  cond=_HamPareto_Nom_w0200  init=from_NominalN100
+Number of Iterations....: 702
+                                   (scaled)                 (unscaled)
+Constraint violation....:  5.4039765896028475e-009   2.4053662514234020e-005
+EXIT: Optimal Solution Found.
+### [7/7] w0100_C  cond=_HamPareto_Nom_w0100  init=backward_cont_from_w0200
+Number of Iterations....: 532
+                                   (scaled)                 (unscaled)
+Constraint violation....:  5.8945474672840825e-009   2.6278194141582389e-005
+EXIT: Optimal Solution Found.

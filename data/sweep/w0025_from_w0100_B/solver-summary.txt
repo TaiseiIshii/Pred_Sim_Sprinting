@@ -1,0 +1,4 @@
+Number of Iterations....: 650
+Constraint violation....:  8.0400825043078500e-011   4.3163140617252793e-007
+EXIT: Optimal Solution Found.
+[weight sweep] Solve_Succeeded ; max constraint 6.48316202501e-07 ; max bound 0

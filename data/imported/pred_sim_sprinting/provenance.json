@@ -1,0 +1,17 @@
+{
+  "commit": "8a8e0344ec0a31b990c5ebf0eed383c9223fea43",
+  "files": [
+    {
+      "local_file": "pareto_checkpoint_audit.csv",
+      "sha256": "72ae18f3a51b0641d9e0f02dabc78709b05688db2e63fc9ff80179da38816b5e"
+    },
+    {
+      "local_file": "regression_summary_N100.csv",
+      "sha256": "c1375ed3e36e8fbdc2300da30bbaa8cef100a62861d4126dccb947f076e66c85"
+    },
+    {
+      "local_file": "raw_mat_recalculated_primary_N100.csv",
+      "sha256": "d7208ada5da47ebc9905f551975319b7d404bffdc717e49eec5810ec9ef1d210"
+    }
+  ]
+}
