@@ -1,0 +1,10 @@
+{
+  "weight": 0.1,
+  "seed": "w0000_F",
+  "source_mat": "pred_sprinting_data_15-August-2026__19-53-23___HamPareto_Nom_w0000.mat",
+  "source_sha256": "e99ad0277a1518aa9fa53f6dc476640ca4ec0bd8decd3abe299347b56fffd7f3",
+  "target_source": "w0100_B",
+  "target_speed_mps": 11.79508959762563,
+  "solver_sha256_lf": "c11b08d2c0098c6904619f19c14c9b57412bf153cab35e37b4879ff89264a446",
+  "modified_solver_sha256": "a84e13ed76dc6fc37811d0cec57e6b56629387164bde0b4eefdb27300cc6b96a"
+}

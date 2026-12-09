@@ -1,0 +1,12 @@
+This is Ipopt version 3.12.3, running with linear solver mumps.
+Number of Iterations....: 267
+(scaled)                 (unscaled)
+Objective...............: -4.9205531068492483e+001  -1.1788010527978136e+002
+Dual infeasibility......:  4.1164309671378599e-007   9.8616010283014256e-007
+Constraint violation....:  2.3219835363789174e-010   6.4463078786047845e-007
+Complementarity.........:  5.1254962495601399e-011   1.2278986211291076e-010
+Overall NLP error.......:  4.1164309671378599e-007   9.8616010283014256e-007
+Total CPU secs in IPOPT (w/o function evaluations)   =   5610.846
+Total CPU secs in NLP function evaluations           =    689.086
+EXIT: Optimal Solution Found.
+[speed match] returned Solve_Succeeded ; residual 1.7763568394e-15 ; max constraint 6.4463078786e-07 ; max bound 0
